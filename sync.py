@@ -26,15 +26,16 @@ def git(*a):
 def main():
     if git("rev-parse", "--git-dir").returncode:
         return print(f"SYNC WARNING: {D.name} is not a git clone, so it cannot sync. Reinstall it with git clone.")
+    host = socket.gethostname().split(".")[0]
+    # a rebase also writes commits, so it needs the identity too (a PC without global git config failed here)
+    who = [] if git("config", "user.email").stdout.strip() else ["-c", f"user.name={host}", "-c", f"user.email={host}@users.noreply.github.com"]
     if git("status", "--porcelain").stdout.strip():
-        host = socket.gethostname().split(".")[0]
-        who = [] if git("config", "user.email").stdout.strip() else ["-c", f"user.name={host}", "-c", f"user.email={host}@users.noreply.github.com"]
         git("add", "-A")
         c = git(*who, "commit", "-q", "-m", f"Sync from {host} {datetime.datetime.now():%Y-%m-%d %H:%M}")
         if c.returncode:
             return print(f"SYNC WARNING: could not commit local changes ({(c.stderr or c.stdout).strip()[:200]}). Using the local copy.")
     old = git("rev-parse", "HEAD").stdout.strip()
-    p = git("pull", "-q", "--rebase")
+    p = git(*who, "pull", "-q", "--rebase")
     if p.returncode:
         git("rebase", "--abort")
         return print(f"SYNC WARNING: could not pull ({p.stderr.strip()[:200]}). Using the local copy; local edits stay committed.")
