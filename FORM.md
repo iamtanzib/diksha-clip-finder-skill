@@ -1,0 +1,27 @@
+# New episode: clip finding form
+
+Fill this in and paste it into Claude Code (or type `/diksha-clip-finder` and paste it after).
+Only the first line is required.
+
+```
+/diksha-clip-finder
+Transcript:        E:\...\<episode> transcript.json
+Guest:             <name>, <role> at <company>
+Episode:           <short name, e.g. Shawn>
+Client requests:   <e.g. 05:08-05:55, 07:34-08:38>   (or: none)
+Cold open ends:    <mm:ss>                          (or: find it)
+How many clips:    10                               (+2-3 bonus)
+Output folder:     <folder>                         (or: next to the transcript)
+Avoid:             <topics or moments you don't want> (or: none)
+```
+
+Then:
+1. Claude writes `SHORTS_REELS_CLIPS_<Guest>.md` (the review doc). Review it.
+2. Reply with changes: "drop clip 2 and 9", "client wants 12:10-13:05", "here is the corrected transcript: <path>".
+3. When it's right, say "make the client doc". You get `<Guest> Clips.md` in the client format.
+4. Later, report results so the skill learns. For example:
+   - "client picked 1, 3, 4, 6, 8 for edit"
+   - "clip 5 got 50K views"
+   - "client didn't like clip 7: too salesy"
+
+   Claude records them in `data/episodes/`, and your PC and Mac both get the update.
