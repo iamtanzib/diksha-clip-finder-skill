@@ -16,9 +16,9 @@ Avoid:             <topics or moments you don't want> (or: none)
 ```
 
 Then:
-1. Claude writes `SHORTS_REELS_CLIPS_<Guest>.md` (the review doc). Review it.
+1. Claude writes `SHORTS_REELS_CLIPS_<Guest>.html` (the review doc, clean: title, duration, table, transcript). Review it.
 2. Reply with changes: "drop clip 2 and 9", "client wants 12:10-13:05", "here is the corrected transcript: <path>".
-3. When it's right, say "make the client doc". You get `<Guest> Clips.md` in the client format.
+3. When it's right, name the clips to send ("2, 3, 4, 6, 7, 8, 10"). You get `<Guest> Clips.html`: only those clips, renumbered, ready to paste into Google Docs.
 4. Later, report results so the skill learns. For example:
    - "client picked 1, 3, 4, 6, 8 for edit"
    - "clip 5 got 50K views"

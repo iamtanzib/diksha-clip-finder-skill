@@ -93,9 +93,9 @@ SKILL.md                     the workflow Claude follows (sync → read → cold
 FORM.md                      the fill-in form for a new episode
 sync.py                      PC ↔ Mac sync through this repo
 tools/transcript.py          lines: episode as readable timed lines · cut: snap ranges to words, check lengths · selftest
+tools/clips_html.py          clip doc .md → clean HTML for Google Docs (--keep 2,3,… for the client doc) · selftest
 references/
-  review-doc-example.md      the editor review doc layout (Munawar episode)
-  client-doc-example.md      the client doc layout (Munawar episode)
+  clip-doc-example.md        the clip doc layout (Shawn episode, approved 2026-12-05)
 data/episodes/               one file per episode: every clip, its status and the lessons
 log/learned.md               the taste log (append only, union merge)
 ```
@@ -106,4 +106,5 @@ log/learned.md               the taste log (append only, union merge)
 python3 tools/transcript.py lines "episode.json" > episode_lines.txt
 python3 tools/transcript.py cut "episode.json" 02:53.1-03:39.2 05:41.9-06:25
 python3 tools/transcript.py selftest
+python3 tools/clips_html.py selftest
 ```
