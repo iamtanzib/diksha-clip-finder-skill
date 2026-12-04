@@ -7,3 +7,4 @@ One line per signal: `- YYYY-MM-DD (Episode): what happened: why`. This file mer
 - 2026-10-26 (Munawar): editor rejected "Clay Cup final challenge + AI cold email" and "4-minute video got me the interview": no reason given (guess: needs setup / no universal lesson).
 - 2026-10-26 (Munawar): client asked for 05:08–05:55 (community flywheel) and 07:34–08:38 (KPIs vs have a good time). Client requests beat the cold-open rule.
 - 2026-11 (Munawar): the 5 clips that went to the final edit were all universal lessons that stand alone (product test, UGC beats ads, define your role, hire odd backgrounds, be visible when remote).
+- 2026-12-05 (test): sync test line from simulated Mac
