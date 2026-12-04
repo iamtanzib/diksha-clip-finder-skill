@@ -86,17 +86,19 @@ It snaps each range to word edges, prints the exact words and lengths, and flags
 
 ## 6. Output 1: the review doc (for the editor)
 
-Write `<out>/SHORTS_REELS_CLIPS_<Guest>.md`, using the exact layout of `references/review-doc-example.md`:
-- **Header:** source file, episode length, guest, host, timestamps as `mm:ss` from the full episode, the cold-open rule and the off-limits list, and the rules in one line.
-- **Each clip:**
-  - `## Clip N — "title"`
-  - **Type:** Straight / Stitched (n pieces) · **Length:** ~Xs
-  - **On-screen hook text:** "…"
-  - A time table (`Start | End`, or `Order | Start | End`), with decimal seconds
-  - **Transcript:** pieces labelled A/B/C, with " — " between speakers
-  - **Why it works:** 1–2 lines
-  - **Edit note:** on-screen text ideas, a Reels cut, lines to trim, a context caption if needed
-- **Bonus clips**, then **Posting suggestions:** the 3 to post first, the caption CTA "Full episode on the channel. Link in bio.", and transcript errors to fix in captions (names, brands).
+The editor pastes the doc into Google Docs, so it must be clean and simple (editor, 2026-12-05 Shawn). Only: clip title, duration, a parts table and the transcript. **No** header, sources, rules, off-limits list, hook text, why it works, edit notes or posting suggestions in the doc.
+
+1. Write `<out>/SHORTS_REELS_CLIPS_<Guest>.md` in the exact layout of `references/clip-doc-example.md`:
+   - `# <Guest> Clips`
+   - per clip: `## Clip N — "title"`, then `**Type:** Straight / Stitched (n pieces) · **Length:** ~Xs`, then the table (`| Start | End |`, or `| Order | Start | End |` for stitched, decimal seconds), then `**Transcript:**` and one `>` line per piece (`**A:** …`), " — " between speakers.
+   - bonus clips the same way, headed `## Bonus B1 — "title"` (always a table, even for one range).
+2. Make the HTML the editor actually uses:
+   ```
+   PY S/tools/clips_html.py "<out>/SHORTS_REELS_CLIPS_<Guest>.md" "<out>/SHORTS_REELS_CLIPS_<Guest>.html"
+   ```
+   Open it (`open` on macOS, `start` on Windows). Never hand-write the HTML or restyle the tables: the tool's small fixed-width table is the approved look and doesn't break in Google Docs.
+3. Put everything else **in the chat reply**, short: the off-limits list, soft overlaps, Reels-cut ideas, the 3 to post first, transcript errors to fix in captions.
+4. If the editor pastes and gets bullets everywhere: their Doc cursor was in a bulleted list. Tell them Cmd/Ctrl+A then Cmd/Ctrl+Shift+8 in Docs.
 
 Then record it (step 9) and stop. The editor reviews before anything goes to the client.
 
@@ -109,18 +111,13 @@ The editor says things like "I don't like clip 2 and 9", "the client wants 5:08�
 
 ## 8. Output 2: the client clip document
 
-When the editor approves, write `<out>/<Guest> Clips.md` in the client format (`references/client-doc-example.md`):
+When the editor names the clips to send (e.g. "2, 3, 4, 6, 7, 8, 10"), make the client HTML from the same .md:
 ```
-# **<Guest> Clips**
-
-## **Clip 1: <short title>**
-
-**02:53 \- 03:40:** <transcript of the piece>
-**05:41 \- 06:25:** <next piece, if stitched>
+PY S/tools/clips_html.py "<out>/SHORTS_REELS_CLIPS_<Guest>.md" "<out>/<Guest> Clips.html" --keep 2,3,4,6,7,8,10
 ```
-Times are whole seconds, rounded outward so no word gets cut. No why, no edit notes, no hook text. Only the client-facing list.
+It keeps only those clips, renumbers them 1..n, drops the bonus clips, and uses the same clean layout and table. Open it. Nothing else goes in it.
 A Premiere shorts-plan JSON is made only if the editor asks. It uses the `shorts-plan-v1` format from the Munawar episode (`munawar_shorts_plan.json`).
-Then record it (step 9).
+Then record it (step 9): the kept clips are `client-doc`, the rest `rejected-editor`.
 
 ## 9. Record and learn (after steps 6, 7 and 8, and whenever the editor reports results)
 

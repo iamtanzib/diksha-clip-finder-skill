@@ -3,8 +3,8 @@
 Finds Shorts / Reels clips in a full episode of **The Quest with Diksha** and writes the clip list the way the editor and the client want it. It **learns from every episode**: which clips were kept, rejected, requested or performed. It stays in sync between a Windows PC and a Mac through this repo.
 
 - **Input:** the episode's word-level transcript (JSON from the Srijon captioner, or an `.srt`).
-- **Output 1:** a review doc for the editor (`SHORTS_REELS_CLIPS_<Guest>.md`). Each clip has word-exact cut points, the hook text, the transcript, why it works and edit notes.
-- **Output 2:** after approval, the client doc (`<Guest> Clips.md`) in the client's format.
+- **Output 1:** a review doc for the editor (`SHORTS_REELS_CLIPS_<Guest>.md` + `.html` to paste into Google Docs). Each clip: title, duration, word-exact cut-point table, transcript. Nothing else.
+- **Output 2:** after approval, the client doc (`<Guest> Clips.html`): only the picked clips, renumbered, same clean layout.
 - **Not included:** editing the clips. That is the [diksha-clip](https://github.com/iamtanzib/diksha-clip-skill) skill.
 
 ---
