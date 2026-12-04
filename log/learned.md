@@ -8,3 +8,6 @@ One line per signal: `- YYYY-MM-DD (Episode): what happened: why`. This file mer
 - 2026-10-26 (Munawar): client asked for 05:08–05:55 (community flywheel) and 07:34–08:38 (KPIs vs have a good time). Client requests beat the cold-open rule.
 - 2026-11 (Munawar): the 5 clips that went to the final edit were all universal lessons that stand alone (product test, UGC beats ads, define your role, hire odd backgrounds, be visible when remote).
 - 2026-12-05 (Shawn): intro VO repeated most guest numbers (500 views, 200K); proposed clips touching them as flagged soft overlaps instead of dropping them: awaiting editor's call.
+- 2026-12-05 (Shawn): editor kept clips 2,3,4,6,7,8,10 for the client; kept all 3 intro-VO soft overlaps (4, 7, 8): host intro VO facts are OK, only lifted cold-open lines are off-limits.
+- 2026-12-05 (Shawn): editor rejected "Stop selling AI, sell the outcome", "AI engineer salary", "what business to start (roots/range/reach)" and all bonuses: no reason given (guess: 1 and 5 off the YouTube-growth theme, 9 tied to the guest's skill).
+- 2026-12-05 (Shawn): editor wants the client doc as plain HTML to paste into Google Docs: headings, a divider per clip, duration, a small fixed-width Order/Start/End table, transcript; nothing else.
