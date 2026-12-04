@@ -9,3 +9,4 @@ One line per signal: `- YYYY-MM-DD (Episode): what happened: why`. This file mer
 - 2026-11 (Munawar): the 5 clips that went to the final edit were all universal lessons that stand alone (product test, UGC beats ads, define your role, hire odd backgrounds, be visible when remote).
 - 2026-12-05 (test): sync test line from simulated Mac
 - 2026-12-05 (test): from mac
+- 2026-12-05 (test): from pc
