@@ -4,7 +4,7 @@
 - **Review doc:** `/Volumes/1 TB HDD/Diksha Shawn/SHORTS_REELS_CLIPS_Shawn.md` (2026-12-05)
 - **Guest:** Sean/Shawn Weigand (spelling unconfirmed), AI enablement engineer + AI YouTuber (Gemini), free "Business Builder" AI skill
 - **Client doc:** `/Volumes/1 TB HDD/Diksha Shawn/Shawn Clips.html` (2026-12-05, 7 clips, renumbered 1-7)
-- **Shorts plan:** `/Volumes/1 TB HDD/Diksha Shawn/Diksha Shawn Episode /AI CUT/Shawn_client_shorts_plan_v01.json` (2026-12-05, client #1 #2 #5 #7, 24 fps, frames from `Diksha Shawn Episode /Transcripts/05_FINAL_CUT_TRANSCRIPT.json`)
+- **Shorts plan:** `/Volumes/1 TB HDD/Diksha Shawn/Diksha Shawn Episode /AI CUT/Shawn_client_shorts_plan_v02_final_episode.json` (2026-12-05, client #1 #2 #5 #7, 24 fps, final-episode timeline; word edges from `Transcripts/05_FINAL_CUT_TRANSCRIPT.json` + 59.0 s)
 - **Cold open:** 00:00–00:27, intro VO 00:27–00:54
 
 | # | Clip | Type | Range | Status | Note |
@@ -29,4 +29,4 @@
 - Editor kept all 3 soft-overlap clips (4, 7, 8): intro voice-over facts are fine to clip; only the lifted cold-open lines are off-limits.
 - Editor dropped the sales lesson (1), the salary clip (5), the product-adjacent framework (9) and all bonuses; no reasons given.
 - Client picked 1, 2, 5, 7 (stories with numbers: 10K Reddit, first clients, 200K video, quitting the agency); dropped the strategist advice, the AI tool stack and the live coaching.
-- `Shawn transcript v1.json` is really an SRT of the published episode (cold open + intro VO, +~59-61 s vs the final cut). The shorts plan uses `05_FINAL_CUT_TRANSCRIPT.json` (word-level, matches the final-cut sequence); future Shawn cut points come from that file.
+- The editor's final transcript (`Shawn transcript v1.json` = `/Volumes/128 gb/Downloads/Shawn transcript.json`) is an SRT of the FINAL episode, saved as .json, phrase-level only. Final episode = 59.0 s cold open + intro VO, then the final cut, so `05_FINAL_CUT_TRANSCRIPT.json` word times + 59.0 s give word-exact cuts on the final timeline (checked at 9 points, ±0.02 s).
