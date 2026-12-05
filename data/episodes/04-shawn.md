@@ -4,7 +4,7 @@
 - **Review doc:** `/Volumes/1 TB HDD/Diksha Shawn/SHORTS_REELS_CLIPS_Shawn.md` (2026-12-05)
 - **Guest:** Sean/Shawn Weigand (spelling unconfirmed), AI enablement engineer + AI YouTuber (Gemini), free "Business Builder" AI skill
 - **Client doc:** `/Volumes/1 TB HDD/Diksha Shawn/Shawn Clips.html` (2026-12-05, 7 clips, renumbered 1-7)
-- **Shorts plan:** `/Volumes/1 TB HDD/Diksha Shawn/Diksha Shawn Episode /AI CUT/Shawn_client_shorts_plan_v02_final_episode.json` (2026-12-05, client #1 #2 #5 #7, 24 fps, final-episode timeline; word edges from `Transcripts/05_FINAL_CUT_TRANSCRIPT.json` + 59.0 s)
+- **Shorts plan:** `/Volumes/1 TB HDD/Diksha Shawn/Diksha Shawn Episode /AI CUT/Shawn_client_shorts_plan_v02_final_episode.json` (2026-12-05, client #1 #2 #5 #7, 24 fps, sequence `SHAWN_EPISODE_V1` 41790 frames; word edges from `Transcripts/05_FINAL_CUT_TRANSCRIPT.json` + 59.0 s)
 - **Cold open:** 00:00–00:27, intro VO 00:27–00:54
 
 | # | Clip | Type | Range | Status | Note |
