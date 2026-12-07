@@ -1,4 +1,4 @@
-# Ep 5: Where We Meet Ep2 (Priyanka / Occasia client, not Diksha)
+# Ep 2: Kiran Kaur + Shirin Shah (Where We Meet Ep2)
 
 - **Show:** Where We Meet by Occasia. Host Priyanka; guests Kiran Kaur (Girl Dreamer) and Shirin Shah (South Asian Sisters Speak, SAS). 3 people, not the Diksha format.
 - **Transcript:** `/Volumes/128 gb/Priyanka Podcast/Transcripts/Priyanka Final Cut Trancript.json` (47:34, final cut, starts at "Hi, everyone": cold open not in this file)
@@ -23,7 +23,7 @@
 | B3 | New generation: digital first | Stitched 2 | 12:37.3–13:08.6 + 13:12.1–13:28.9 | client-doc (client #8, bonus promoted) | |
 
 ## Lessons
-- Skill works for non-Diksha shows: a 3-person panel needs a speaker per piece; no-punctuation stretches make `cut` flag mid-sentence everywhere, so check edges by word times.
+- A 3-person panel needs a speaker per piece; no-punctuation stretches make `cut` flag mid-sentence everywhere, so check edges by word times.
 - When the cold open has several versions, check the final build's source for which lines it really uses before marking off-limits.
 - Cold open took the episode's best theme (no-shows / free events); clips around it go in as flagged soft overlaps, not dropped.
 - Editor dropped both origin stories (1 dentist, 2 Tinder blog) and the 6-months-of-work clip (5), no reason given (guess: origin stories too personal/long for this show; 5 close to the cold-open 'what it cost the organiser' theme). Kept the opinion/lesson clips and promoted bonus B3.

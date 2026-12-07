@@ -1,4 +1,4 @@
-"""Transcript helper for diksha-clip-finder.
+"""Transcript helper for clip-finder.
 
     python transcript.py lines <transcript>                 whole episode as compact "[mm:ss.s] text" lines
     python transcript.py cut <transcript> 02:53.1-03:39.2 [11:52-12:53.8 ...]

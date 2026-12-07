@@ -1,11 +1,11 @@
-# diksha-clip-finder: Claude Code skill
+# clip-finder: Claude Code skill
 
-Finds Shorts / Reels clips in a full episode of **The Quest with Diksha** and writes the clip list the way the editor and the client want it. It **learns from every episode**: which clips were kept, rejected, requested or performed. It stays in sync between a Windows PC and a Mac through this repo.
+Finds Shorts / Reels clips in a full podcast episode for any client (**The Quest with Diksha**, **Where We Meet / Occasia**, or a new one) and writes the clip list the way the editor and that client want it. Each client has a **profile** with its own taste log and episode history, so one client's choices never leak into another's. It **learns from every episode**: which clips were kept, rejected, requested or performed. It stays in sync between a Windows PC and a Mac through this repo.
 
 - **Input:** the episode's word-level transcript (JSON from the Srijon captioner, or an `.srt`).
 - **Output 1:** a review doc for the editor (`SHORTS_REELS_CLIPS_<Guest>.md` + `.html` to paste into Google Docs). Each clip: title, duration, word-exact cut-point table, transcript. Nothing else.
 - **Output 2:** after approval, the client doc (`<Guest> Clips.html`): only the picked clips, renumbered, same clean layout.
-- **Not included:** editing the clips. That is the [diksha-clip](https://github.com/iamtanzib/diksha-clip-skill) skill.
+- **Not included:** editing the clips. That is the editing skills (e.g. [diksha-clip](https://github.com/iamtanzib/diksha-clip-skill)).
 
 ---
 
@@ -15,15 +15,19 @@ You need [Claude Code](https://claude.com/claude-code), git and Python 3. The sk
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/iamtanzib/diksha-clip-finder-skill "$HOME\.claude\skills\diksha-clip-finder"
+git clone https://github.com/iamtanzib/diksha-clip-finder-skill "$HOME\.claude\skills\clip-finder"
 ```
 
 **macOS (Terminal):**
 ```bash
-git clone https://github.com/iamtanzib/diksha-clip-finder-skill ~/.claude/skills/diksha-clip-finder
+git clone https://github.com/iamtanzib/diksha-clip-finder-skill ~/.claude/skills/clip-finder
 ```
 
-Restart Claude Code. The skill shows up as `diksha-clip-finder`.
+Restart Claude Code. The skill shows up as `clip-finder`.
+
+**Already installed under the old name?** Rename the folder once (the git link moves with it):
+- Windows: `Rename-Item "$HOME\.claude\skills\diksha-clip-finder" clip-finder`
+- macOS: `mv ~/.claude/skills/diksha-clip-finder ~/.claude/skills/clip-finder`
 
 **Two rules:**
 - Install with `git clone`, not by downloading a zip. A zip can't sync.
@@ -36,7 +40,8 @@ Restart Claude Code. The skill shows up as `diksha-clip-finder`.
 1. Open Claude Code in any folder.
 2. Fill in [`FORM.md`](FORM.md) and paste it. The short version:
    ```
-   /diksha-clip-finder
+   /clip-finder
+   Client:            diksha               (leave out and Claude asks)
    Transcript:        E:\Diksha Podcast\Episode 4\transcript.json
    Guest:             Name, Role at Company
    Client requests:   05:08-05:55          (or: none)
@@ -59,17 +64,19 @@ Restart Claude Code. The skill shows up as `diksha-clip-finder`.
 
 - **Every session starts with `sync.py`.** It commits local changes, pulls the other device's changes and pushes. If the other device sent something new, Claude starts with a "SKILL UPDATED" note.
 - **After every list, revision or result, the skill records it and syncs again.**
-- **`log/learned.md` merges by union**, so lessons written on both devices on the same day are all kept.
+- **Every taste log (`log/editor.md`, `profiles/*/learned.md`) merges by union**, so lessons written on both devices on the same day are all kept.
 - If you're offline or there's a conflict, sync never blocks the work. It prints `SYNC WARNING` and uses the local copy.
-- To run it by hand: `python3 ~/.claude/skills/diksha-clip-finder/sync.py` (on Windows, `python`).
+- To run it by hand: `python3 ~/.claude/skills/clip-finder/sync.py` (on Windows, `python`).
 
 ## How it learns
 
 | File | What it holds | Who writes it |
 |---|---|---|
-| `data/episodes/NN-<guest>.md` | Every clip proposed for that episode and its status: `proposed` → `rejected-editor` / `rejected-client` / `client-request` / `client-doc` / `final-edit` / `posted`. Also the reason, and the episode's lessons | Claude, after each step |
-| `log/learned.md` | The taste log: one dated line per signal from the editor or the client. It overrides the rules | Claude, append only |
-| `SKILL.md` step 4 | The picking rules. A signal seen in 2 or more episodes gets promoted to a rule here, and a rule that keeps getting overruled is changed | Claude, with a note in its reply |
+| `profiles/<client>/episodes/NN-<guest>.md` | Every clip proposed for that episode and its status: `proposed` → `rejected-editor` / `rejected-client` / `client-request` / `client-doc` / `final-edit` / `posted`. Also the reason, and the episode's lessons | Claude, after each step |
+| `profiles/<client>/profile.md` | The show, host, format, what to avoid, and the client's **Taste** rules | Claude, when a client is added or a signal repeats in 2+ of its episodes |
+| `profiles/<client>/learned.md` | That client's taste log: one dated line per signal. Overrides the rules for that client only | Claude, append only |
+| `log/editor.md` | The editor's own way of working, true for every client (doc format, cold-open handling) | Claude, append only |
+| `SKILL.md` step 5 | The craft rules for every client. A signal only gets promoted here when it shows up for 2 or more **different** clients | Claude, with a note in its reply |
 
 So each episode adds data, and repeated patterns become rules.
 
@@ -79,9 +86,8 @@ So each episode adds data, and repeated patterns become rules.
 
 - **10 clips plus 2–3 bonus.** Each one is either **Straight** (one range) or **Stitched** (2–4 pieces joined in any order).
 - **Hook in the first 2–3 seconds**, then Hook → Value → Payoff. **30–90 seconds** long, and it has to make sense on its own and leave an open loop.
-- **Nothing from the cold open or intro**, not even the main-body copy of those lines. The client's own requests are the exception.
-- **What wins:** universal lessons, myth-busting with numbers, surprising before/afters, stories that end in a lesson, real back-and-forth with Diksha, and how the guest's company actually does it.
-- **What loses:** clips that need setup, anecdotes with no lesson, the guest selling their own thing, and repeats of the same point.
+- **Nothing from the cold open**, not even the main-body copy of those lines. The client's own requests are the exception.
+- **What wins and loses is per client:** see each `profiles/<client>/profile.md`. Every client: no repeats of the same point, nothing that undercuts the client's own business.
 - **Cut points come from word timings,** through `tools/transcript.py cut`. They are never typed from memory.
 
 The full workflow is in [`SKILL.md`](SKILL.md).
@@ -89,15 +95,16 @@ The full workflow is in [`SKILL.md`](SKILL.md).
 ## What's inside
 
 ```
-SKILL.md                     the workflow Claude follows (sync → read → cold open → pick → cut → docs → record)
+SKILL.md                     the workflow Claude follows (sync → client profile → read → cold open → pick → cut → docs → record)
 FORM.md                      the fill-in form for a new episode
 sync.py                      PC ↔ Mac sync through this repo
 tools/transcript.py          lines: episode as readable timed lines · cut: snap ranges to words, check lengths · selftest
 tools/clips_html.py          clip doc .md → clean HTML for Google Docs (--keep 2,3,… for the client doc) · selftest
 references/
   clip-doc-example.md        the clip doc layout (Shawn episode, approved 2026-12-05)
-data/episodes/               one file per episode: every clip, its status and the lessons
-log/learned.md               the taste log (append only, union merge)
+  profile-template.md        the starting profile for a new client
+profiles/<client>/           one folder per client: profile.md, learned.md (taste log), episodes/
+log/editor.md                the editor's own way of working, every client (append only, union merge)
 ```
 
 ## Tool by hand

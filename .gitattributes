@@ -1,2 +1,3 @@
 * -text
-log/learned.md merge=union
+log/*.md merge=union
+profiles/*/learned.md merge=union

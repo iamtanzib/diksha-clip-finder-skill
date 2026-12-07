@@ -1,10 +1,11 @@
 # New episode: clip finding form
 
-Fill this in and paste it into Claude Code (or type `/diksha-clip-finder` and paste it after).
-Only the first line is required.
+Fill this in and paste it into Claude Code (or type `/clip-finder` and paste it after).
+Only the first line is required. No client named, or a new one? Claude asks.
 
 ```
-/diksha-clip-finder
+/clip-finder
+Client:            <diksha / wwm / new client name>   (leave out and Claude asks)
 Transcript:        E:\...\<episode> transcript.json
 Guest:             <name>, <role> at <company>
 Episode:           <short name, e.g. Shawn>
@@ -24,4 +25,4 @@ Then:
    - "clip 5 got 50K views"
    - "client didn't like clip 7: too salesy"
 
-   Claude records them in `data/episodes/`, and your PC and Mac both get the update.
+   Claude records them in that client's `profiles/<client>/` folder (never in another client's), and your PC and Mac both get the update.
