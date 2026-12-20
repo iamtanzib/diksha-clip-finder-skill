@@ -15,11 +15,11 @@
 | 4 | AI made it very easy to create terrible ads | Stitched 2 | 22:57.3–23:30.4 + 23:41.3–24:02.6 | proposed | swear word at the start |
 | 5 | Delight one customer before you market | Straight | 29:22.4–30:06.4 | proposed | |
 | 6 | Expected 20 people, 300 showed up | Stitched 2 | 02:36.7–02:42.2 + 03:12.3–03:57.5 | proposed | |
-| 7 | YouTube still gets me 300 views a day | Stitched 4 | 16:06.9–16:13.3 + 12:13.0–12:23.1 + 13:54.9–14:05.9 + 16:14.8–16:26.8 | proposed | piece B ends right before a cold-open line |
+| 7 | No new video in a while, still 200 to 300 views a day | Stitched 4 | 16:06.9–16:13.3 + 12:13.0–12:23.1 + 13:54.9–14:05.9 + 16:14.8–16:26.8 | proposed | piece B ends right before a cold-open line |
 | 8 | Why I hate Instagram and TikTok | Stitched 3 | 12:23.9–12:49.3 + 13:37.7–13:43.6 + 14:06.4–14:24.1 | proposed | round 2: cold-open line, editor allowed it; knocks Reels, but so does the cold open |
 | 9 | Why I keep paid ads switched off | Stitched 2 | 19:40.2–19:50.7 + 20:28.6–20:59.0 | proposed | |
 | 10 | How to get ChatGPT to mention you | Straight | 18:44.9–19:34.3 | proposed | mentions his course once |
-| B1 | 10% of my YouTube viewers convert | Stitched 2 | 15:29.6–15:53.8 + 14:57.9–15:29.4 | proposed | round 2: cold-open line as the hook; was the CTA tip alone |
+| B1 | Why YouTube viewers convert better than Instagram | Stitched 2 | 15:29.6–15:53.8 + 14:57.9–15:29.4 | proposed | round 2: cold-open line as the hook; was the CTA tip alone |
 | B2 | Over-delivered so customers do the marketing | Stitched 3 | 06:22.9–06:33.6 + 07:22.9–07:46.9 + 05:31.8–05:51.5 | proposed | was clip 8 in round 1; closest in theme to 5 |
 | – | Haven't opened CapCut in ages | Stitched 2 | 28:42.7–28:47.1 + 25:53.5–26:37.0 | replaced | dropped by Claude in round 2 to make room; not rejected by the editor |
 
