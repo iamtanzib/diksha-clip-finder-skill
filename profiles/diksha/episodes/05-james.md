@@ -1,13 +1,13 @@
 # Ep 5: James McAulay
 
 - **Transcript:** `/Volumes/1 TB HDD/Diksha James/Transcript/FINAL_CUT_TRANSCRIPT.json` (31:06, punctuated, word timings; matches `Export/James Rough Cut.mp4`, no cold open or intro in it)
-- **Approved list:** `/Volumes/1 TB HDD/Diksha James/Transcript/James_APPROVED_CLIPS.md` + `.html` (2026-12-20)
-- **New clips list:** `/Volumes/1 TB HDD/Diksha James/Transcript/James_NEW_CLIPS.md` + `.html` (2026-12-20)
-- **Earlier combined list:** `Transcript/old clip lists/`
+- **Approved list:** `/Volumes/1 TB HDD/Diksha James/Clips/Claude Work/02 Earlier Lists/Round 4 - Approved Clips.md` + `.html` (2026-12-20)
+- **New clips list:** `/Volumes/1 TB HDD/Diksha James/Clips/Claude Work/02 Earlier Lists/Round 4 - New Clips.md` + `.html` (2026-12-20)
+- **Earlier combined lists (rounds 2 and 3):** `/Volumes/1 TB HDD/Diksha James/Clips/Claude Work/02 Earlier Lists/`
 - **Guest:** James McAulay, ex-ElevenLabs growth, solo founder of an AI agent training business (agentaccelerator.ai)
 - **Cold open:** built separately (`James Cold Open_words_aligned.txt`). Main-body copies (off-limits in round 1, allowed by the editor in round 2): 12:23.9–12:34, 12:44.0–12:49, 12:56.3–13:04, 15:29.6–15:54
 - **Intro VO:** built separately (`Voiceover Intro/Voiceover edited_words.txt`)
-- **Client doc:** `/Volumes/1 TB HDD/Diksha James/Transcript/James Clips.html` + `.md` (2026-12-21, 9 clips, renumbered 1–9)
+- **Client doc:** `/Volumes/1 TB HDD/Diksha James/Clips/Claude Work/01 Client List (FINAL)/James Clips.html` + `.md` (2026-12-21, 9 clips, renumbered 1–9)
 
 | # | Clip | Type | Range | Status | Note |
 |---|---|---|---|---|---|
