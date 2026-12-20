@@ -13,3 +13,4 @@ One line per signal: `- YYYY-MM-DD (Episode): what happened: why`. This file mer
 - 2026-12-05 (Shawn): editor wants the client doc as plain HTML to paste into Google Docs: headings, a divider per clip, duration, a small fixed-width Order/Start/End table, transcript; nothing else.
 - 2026-12-05 (Shawn): editor: docs must be clean and simple: only title, duration, parts table, transcript; no hook text, why, edit notes, sources. Delivered as HTML via tools/clips_html.py (approved small fixed-width table); notes go in chat.
 - 2026-12-05 (Shawn): client picked 4 of 7: personal stories with a number in them (10K, first clients, 200K, quit agency); dropped generic advice (strategist), tool list and live coaching.
+- 2026-12-20 (James): editor: "no prob you can use lines used in cold opens": cold-open lines are allowed as clips on James. Not stated whether this holds for every episode, so ask on the next one.

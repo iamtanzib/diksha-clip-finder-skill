@@ -6,3 +6,4 @@ Only signals about the editor's own way of working (doc format, cold-open handli
 - 2026-12-05 (Shawn): editor kept clips 2,3,4,6,7,8,10 for the client; kept all 3 intro-VO soft overlaps (4, 7, 8): host intro VO facts are OK, only lifted cold-open lines are off-limits.
 - 2026-12-05 (Shawn): editor wants the client doc as plain HTML to paste into Google Docs: headings, a divider per clip, duration, a small fixed-width Order/Start/End table, transcript; nothing else.
 - 2026-12-05 (Shawn): editor: docs must be clean and simple: only title, duration, parts table, transcript; no hook text, why, edit notes, sources. Delivered as HTML via tools/clips_html.py (approved small fixed-width table); notes go in chat.
+- 2026-12-20 (James): editor: "no prob you can use lines used in cold opens": cold-open lines are allowed as clips on James. Not stated whether this holds for every episode, so ask on the next one.
