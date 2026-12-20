@@ -7,24 +7,24 @@
 - **Guest:** James McAulay, ex-ElevenLabs growth, solo founder of an AI agent training business (agentaccelerator.ai)
 - **Cold open:** built separately (`James Cold Open_words_aligned.txt`). Main-body copies (off-limits in round 1, allowed by the editor in round 2): 12:23.9–12:34, 12:44.0–12:49, 12:56.3–13:04, 15:29.6–15:54
 - **Intro VO:** built separately (`Voiceover Intro/Voiceover edited_words.txt`)
-- **Client doc:** not made yet
+- **Client doc:** `/Volumes/1 TB HDD/Diksha James/Transcript/James Clips.html` + `.md` (2026-12-21, 9 clips, renumbered 1–9)
 
 | # | Clip | Type | Range | Status | Note |
 |---|---|---|---|---|---|
-| 4 | AI made it very easy to create terrible ads | Stitched 2 | 22:57.3–23:30.4 + 23:41.3–24:02.6 | editor-picked |  |
-| 5 | Delight one customer before you market anything | Straight | 29:22.4–30:06.4 | editor-picked | original cut, no host question |
-| 6 | I expected 20 people on the call. 300 showed up. | Stitched 2 | 02:36.7–02:42.2 + 03:12.3–03:57.5 | editor-picked | original cut, no host question |
-| 8 | Why I hate Instagram and TikTok | Stitched 3 | 12:23.9–12:49.3 + 13:37.7–13:43.6 + 14:06.4–14:24.1 | editor-picked |  |
-| 9 | Why I keep paid ads completely switched off | Stitched 4 | 19:53.5–19:55.4 + 19:40.2–19:50.7 + 20:01.2–20:04.2 + 20:28.6–20:59.0 | editor-picked | context added as the editor asked |
-| B1 | Why YouTube viewers convert better than Instagram | Stitched 3 | 15:29.6–15:53.8 + 14:53.0–14:57.5 + 14:57.9–15:29.4 | editor-picked | context added as the editor asked |
-| 11 | I left ElevenLabs with no plan. Now it's just me and Claude. | Stitched 4 | 02:08.1–02:28.7 + 02:42.2–02:57.9 + 07:52.3–07:59.7 + 08:07.9–08:15.4 | proposed | round 4: new moment |
-| 12 | Claude replaced CapCut for me | Stitched 5 | 28:34.3–28:47.1 + 24:34.1–24:42.1 + 27:58.9–28:04.1 + 28:21.1–28:25.7 + 28:50.4–28:59.7 | proposed | round 4: new moment |
-| 13 | You don't need to be a data scientist to do marketing anymore | Straight | 22:22.0–22:56.5 | proposed | round 4: new moment |
-| 14 | Growing solo on too many channels? Do this first. | Stitched 4 | 00:00.3–00:15.5 + 00:15.6–00:35.6 + 00:57.4–00:59.6 + 01:23.7–01:44.8 | proposed | round 4: new moment |
-| 15 | When should a new startup turn on paid ads? | Stitched 3 | 20:59.3–21:09.8 + 21:23.6–21:32.6 + 21:34.5–22:20.2 | proposed | round 4: new moment |
-| 16 | What I charged my first customers | Stitched 5 | 06:47.8–06:50.8 + 04:22.3–04:25.4 + 05:52.0–05:59.7 + 06:10.7–06:22.8 + 06:57.6–07:05.5 | proposed | was 7 in round 3 |
-| 17 | How I went from 60 customers to 600 | Stitched 2 | 06:01.1–06:07.3 + 10:48.1–11:28.5 | proposed | was B2 in round 3 |
-| 18 | This $10 setup replaced SEMrush and Ahrefs for me | Stitched 3 | 17:23.2–17:27.3 + 17:31.9–17:49.3 + 18:01.7–18:42.7 | proposed | was 10 in round 3 |
+| 4 | AI made it very easy to create terrible ads | Stitched 2 | 22:57.3–23:30.4 + 23:41.3–24:02.6 | client-doc (client #1) |  |
+| 5 | Delight one customer before you market anything | Straight | 29:22.4–30:06.4 | client-doc (client #2) |  |
+| 6 | I expected 20 people on the call. 300 showed up. | Stitched 2 | 02:36.7–02:42.2 + 03:12.3–03:57.5 | client-doc (client #3) |  |
+| 8 | Why I hate Instagram and TikTok | Stitched 3 | 12:23.9–12:49.3 + 13:37.7–13:43.6 + 14:06.4–14:24.1 | client-doc (client #4) |  |
+| 9 | Why I keep paid ads completely switched off | Stitched 4 | 19:53.5–19:55.4 + 19:40.2–19:50.7 + 20:01.2–20:04.2 + 20:28.6–20:59.0 | client-doc (client #5) | context added as the editor asked |
+| B1 | Why YouTube viewers convert better than Instagram | Stitched 3 | 15:29.6–15:53.8 + 14:53.0–14:57.5 + 14:57.9–15:29.4 | client-doc (client #6) | context added as the editor asked |
+| 11 | I left ElevenLabs with no plan. Now it's just me and Claude. | Stitched 4 | 02:08.1–02:28.7 + 02:42.2–02:57.9 + 07:52.3–07:59.7 + 08:07.9–08:15.4 | rejected-editor | not picked, no reason given |
+| 12 | Claude replaced CapCut for me | Stitched 5 | 28:34.3–28:47.1 + 24:34.1–24:42.1 + 27:58.9–28:04.1 + 28:21.1–28:25.7 + 28:50.4–28:59.7 | rejected-editor | not picked, no reason given |
+| 13 | AI does your marketing numbers now. This skill still matters. | Stitched 4 | 22:22.0–22:56.5 + 18:12.0–18:33.8 + 23:15.5–23:18.4 + 23:28.1–23:40.4 | client-doc (client #7) | expanded from 34s: editor said too short, collect related parts |
+| 14 | Growing solo on too many channels? Do this first. | Stitched 4 | 00:00.3–00:15.5 + 00:15.6–00:35.6 + 00:57.4–00:59.6 + 01:23.7–01:44.8 | client-doc (client #8) |  |
+| 15 | When should a new startup turn on paid ads? | Stitched 3 | 20:59.3–21:09.8 + 21:23.6–21:32.6 + 21:34.5–22:20.2 | client-doc (client #9) |  |
+| 16 | What I charged my first customers | Stitched 5 | 06:47.8–06:50.8 + 04:22.3–04:25.4 + 05:52.0–05:59.7 + 06:10.7–06:22.8 + 06:57.6–07:05.5 | rejected-editor | not picked, no reason given |
+| 17 | How I went from 60 customers to 600 | Stitched 2 | 06:01.1–06:07.3 + 10:48.1–11:28.5 | rejected-editor | not picked, no reason given |
+| 18 | This $10 setup replaced SEMrush and Ahrefs for me | Stitched 3 | 17:23.2–17:27.3 + 17:31.9–17:49.3 + 18:01.7–18:42.7 | rejected-editor | not picked, no reason given |
 | – | Claude edited a video while we were talking | Stitched 4 | 24:19.6–24:42.1 + 24:44.3–24:52.2 + 25:19.6–25:38.2 + 25:39.3–25:44.6 | rejected-editor | round 3 rework of a passed-over clip; the editor wanted new clips instead |
 | – | He left ElevenLabs. Now it's just him and Claude. | Stitched 4 | 02:08.1–02:28.7 + 07:52.3–07:59.7 + 08:07.9–08:15.4 + 08:53.7–09:02.7 | rejected-editor | round 3 rework of a passed-over clip; the editor wanted new clips instead |
 | – | They had 400K followers. I had 42 emails. | Stitched 3 | 09:24.6–09:28.9 + 09:34.5–10:02.3 + 10:10.5–10:29.0 | rejected-editor | round 3 rework of a passed-over clip; the editor wanted new clips instead |
