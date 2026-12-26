@@ -9,6 +9,7 @@
 - **Intro VO:** built separately (`Voiceover Intro/Voiceover edited_words.txt`)
 - **Client doc:** `/Volumes/1 TB HDD/Diksha James/Clips/Claude Work/01 Client List (FINAL)/James Clips.html` + `.md` (2026-12-21, 9 clips, renumbered 1–9)
 - **Pipeline comment clips:** `/Volumes/1 TB HDD/Diksha James/Clips/Claude Work/04 Pipeline Comment Clips/James Clips - Pipeline Comments.html` + `.md` (2026-12-26, clips 10-12, numbered after the client doc's 1-9)
+- **Clip Builder plan:** `/Volumes/1 TB HDD/Diksha James/AI CUT/clips/James_clips_shorts_plan_v01.json` (2026-12-26, for JAMES_V1 = rough cut + 1516 frames; 8 clips, plan 1-8 = client #1, #2, #3, #5, #9, then P10, P11, P12)
 
 | # | Clip | Type | Range | Status | Note |
 |---|---|---|---|---|---|
@@ -45,3 +46,4 @@
 - Cold-open lines were allowed as clips here, which overrides the standing ban.
 - The client asked for the followers and first-cohort moments that the editor had passed over in earlier rounds (#16, 42 emails).
 - A timestamped client note marks what was just said: clip the passage that ends at the note, not what comes after it.
+- Word times next to spoken numbers and names can be wrong in FINAL_CUT_TRANSCRIPT (client #3 piece A and #9 piece B ended on the wrong word). Compare with `James Rough Cut - words.json` and the audio level before cutting.
