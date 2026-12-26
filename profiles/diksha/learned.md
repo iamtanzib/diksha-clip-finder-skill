@@ -20,3 +20,5 @@ One line per signal: `- YYYY-MM-DD (Episode): what happened: why`. This file mer
 - 2026-12-21 (James): from the new list the editor picked 13 (AI does the marketing numbers), 14 (too many channels, do keyword research), 15 (when to turn on paid ads); did not pick left ElevenLabs, Claude replaced CapCut, first price, 60 to 600, $10 SEO setup: no reason given (guess: all three picks open on Diksha's question and answer something any marketer asks).
 - 2026-12-21 (James): editor found a 34s clip too short and wanted it expanded with related parts from elsewhere in the episode.
 - 2026-12-26 (James): client asked on Pipeline for the first-cohort question ("lot of people want to start this"), no followers yet a 100K business, and creativity. The first two were passed over by the editor earlier: how-I-started stories with numbers appeal to her.
+- 2026-12-26 (James): editor: a client's Pipeline note refers to what was said before its timestamp, so do not add material from after the note (creativity clip).
+- 2026-12-26 (James): editor found the 80s first-cohort clip too long; cut to 49s.

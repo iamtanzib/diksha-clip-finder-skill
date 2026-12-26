@@ -36,11 +36,12 @@
 | – | How to get ChatGPT to mention you | Straight | 18:44.9–19:34.3 | rejected-editor | round 2 list: not picked; editor: not interesting, no proper context |
 | – | Over-delivered so customers do the marketing | Stitched 3 | 06:22.9–06:33.6 + 07:22.9–07:46.9 + 05:31.8–05:51.5 | rejected-editor | round 2 list: not picked; editor: not interesting, no proper context |
 | – | Haven't opened CapCut in ages | Stitched 2 | 28:42.7–28:47.1 + 25:53.5–26:37.0 | replaced | dropped by Claude in round 2 to make room; not rejected by the editor |
-| P10 | 60 people joined my first cohort. Here's what I charged. | Stitched 3 | 05:52.0–06:33.7 + 06:54.4–07:05.7 + 07:19.5–07:46.9 | client-request | Diksha on Pipeline at 06:12: "the cohort question is cool actually may be becuase lot of people want to start this" |
+| P10 | 60 people joined my first cohort. Here's what I charged. | Stitched 3 | 05:52.0–06:15.9 + 06:57.6–07:05.7 + 06:16.2–06:33.7 | client-request | Diksha on Pipeline at 06:12: "the cohort question is cool actually may be becuase lot of people want to start this"; editor asked for shorter, 80s cut to 49s |
 | P11 | They had 400K followers. I had 42 emails. I still hit 100K. | Stitched 3 | 08:44.5–08:48.0 + 09:33.4–10:29.1 + 08:53.7–09:02.8 | client-request | Diksha on Pipeline at 09:47: "very good clip", other creators have many followers, he did not, yet built a 100K business |
-| P12 | AI does the numbers. Creativity is still your job. | Stitched 4 | 22:22.0–22:28.2 + 22:50.9–22:56.3 + 23:15.5–23:40.4 + 23:46.3–24:02.7 | client-request | Diksha on Pipeline at 23:39: "also good clip on creattivity !!"; shares about 31s with client #1 |
+| P12 | AI does the numbers. Creativity is still your job. | Stitched 2 | 22:22.0–22:56.4 + 23:15.5–23:40.4 | client-request | Diksha on Pipeline at 23:39: "also good clip on creattivity !!"; shares about 15s with client #1; v1 ran past the note to 24:02, editor corrected |
 
 ## Lessons
 - The editor picked 4, 5, 6, 8, 9 and B1. The first lists were cut to the guest's answer only, so viewers could not tell what 'it' or 'them' was. Put the host's question, or a line that names the topic, in front.
 - Cold-open lines were allowed as clips here, which overrides the standing ban.
 - The client asked for the followers and first-cohort moments that the editor had passed over in earlier rounds (#16, 42 emails).
+- A timestamped client note marks what was just said: clip the passage that ends at the note, not what comes after it.
